@@ -98,6 +98,14 @@
       "prettier --write--parser json"
     ]
   },
+  "overrides": {
+    "cross-spawn": "7.1.1"
+  },
+  "pnpm": {
+    "overrides": {
+      "cross-spawn": "7.1.1"
+    }
+  },
   "keywords": [
     "vue",
     "vue3",
