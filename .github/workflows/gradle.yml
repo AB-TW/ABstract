@@ -34,6 +34,9 @@ jobs:
         - name: Dependency Check
           env:
             NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
+            # Dependency-Check loads the NVD database into the Gradle JVM.
+            # The default ~512m heap runs out of memory once that database grows.
+            GRADLE_OPTS: -Dorg.gradle.jvmargs=-Xmx4g
           run: |
             if [ -z "${NVD_API_KEY}" ]; then
               echo "::error::NVD_API_KEY repository secret is required. Request a free key at https://nvd.nist.gov/developers/request-an-api-key and add it as a GitHub Actions secret."
