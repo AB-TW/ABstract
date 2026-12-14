@@ -28,7 +28,7 @@ The socket path depends on the Colima profile. A current default install often u
 
 软件构件工具： Gradle 8.14.1
 
-基础框架： Spring Boot 4.0.6
+基础框架： Spring Boot 4.1.3
 
 Web框架：Spring WebFlux、Spring RSocket
 
